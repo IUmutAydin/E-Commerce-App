@@ -1,7 +1,7 @@
 spring:
   data:
     mongodb:
-      username: test1
+      username: test
       password: test1234
       host: localhost
       port: 27017
